@@ -7,5 +7,5 @@ function sum(n) {
    
     return summation
 }
-
+// 2nd commit - with one comment
 console.log(sum(numbers));
